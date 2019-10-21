@@ -18,3 +18,12 @@ You will receive a JSON response similar to this one:
 ```
 
 If you follow this shortenedURL, you will receive back the original URL you provided at the beginning.
+
+In case you want to check the H2 in-memory database, you can do so.
+
+Open http://localhost:8080/h2-console/
+```
+Database: jdbc:h2:mem:SHORTURLSDB
+User: admin
+Password: k5VHf77RdM
+```
