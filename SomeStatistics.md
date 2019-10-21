@@ -16,3 +16,12 @@ page = current page of pagination
 pageSize = number of records in this page
 minHits = minimum number of hits a Shortened URL should have be listed in this query.
 ```
+**Total number of urls stored in database**
+* /statistics/count
+
+**List all URLs in the database**
+* /statistics/list
+```
+Only a convenience method that I left available for debugging and learning purpose.
+It should be removed from application when running for real.
+```
